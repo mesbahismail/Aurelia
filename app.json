@@ -7,7 +7,9 @@
     "userInterfaceStyle": "dark",
     "web": {
       "bundler": "metro",
-      "output": "single"
+      "output": "single",
+      "name": "Aurelia — Wallet",
+      "favicon": "./assets/favicon.png"
     },
     "ios": {
       "supportsTablet": false,
